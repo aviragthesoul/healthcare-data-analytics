@@ -10,7 +10,7 @@ Tools: Excel · SQL Server · Power BI · Python (pandas, seaborn, matplotlib)
 ## Dashboard Preview
 
 ### Power BI Dashboard
-<img src="Screenshot(586).png" width="800" alt="Power BI Dashboard">
+<img src="Power_Bi_file/Screenshot (586).png" width="800" alt="Power BI Dashboard">
 
 ### Excel Dashboard
 ![Excel Dashboard](images/excel_dashboard.png)
