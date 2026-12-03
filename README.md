@@ -13,4 +13,4 @@ Tools: Excel · SQL Server · Power BI · Python (pandas, seaborn, matplotlib)
 <img src="Power_Bi_file/Screenshot (586).png" width="800" alt="Power BI Dashboard">
 
 ### Excel Dashboard
-<img src="" width="800" alt="Power BI Dashboard">
+<img src="Excel_file/Screenshot (592).png" width="800" alt="Power BI Dashboard">
