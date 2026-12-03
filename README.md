@@ -18,3 +18,6 @@ An interactive 5-page dashboard built on a 7-table data model with 12 relationsh
 
 ### Excel Dashboard
 <img src="Excel_file/Screenshot (592).png" width="800" alt="Power BI Dashboard">
+
+
+The same analysis rebuilt in Excel with Power Pivot. It has KPI cards, PivotCharts for departments, regions, diagnoses and appointment trends, and Year, Region and Month slicers that filter the whole dashboard.
